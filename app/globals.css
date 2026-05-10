@@ -1,21 +1,21 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --font-main: 'Inter', sans-serif;
+  --item-gradient-start:#94CDFF;
+  --item-gradient-end:#BAD0E3;
+
+  
+
+  --card-bg: #ffffff;
+  --avatar-bg: #fb046f;
+  --item-bg: #94CDFF;
+
+  --btn-primary: #355C7D;
+  --btn-secondary: #355C7D ;
+  --btn-danger: #355C7D ;
   }
 }
 
